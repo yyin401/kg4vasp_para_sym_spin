@@ -1,0 +1,19 @@
+F90=gfortran
+#F90=ifort
+# Add -fopenmp here (enables both compilation and linking)
+FLAGS = -fopenmp -O3   # ← add -fopenmp; also add -O3 or other flags you like
+
+DEPS = 
+OBJ = preclib.o vars.o read_input.o read_dat.o sigma_real.o sigma_real_dc.o sum_rule.o  kg4vasp.o
+
+%.o: %.f90 $(DEPS)
+	$(F90) -c -o $@ $< $(FLAGS)
+
+kg4vasp.x: $(OBJ)
+	$(F90) -o $@ $^ $(FLAGS)
+
+
+PHONY: clean
+
+clean:
+	rm -f *.o *.mod *.x
