@@ -1,0 +1,23 @@
+ MPI initialized with           20  processes
+ ===== INPUT PARAMETERS ======
+ -----------------------------
+ SYSTEM = Al-tst                                  
+ FILE_NABLA = nabla.dat                     
+ NBANDS =         1536
+ NKPOINTS =            1
+ NP_FREQ =          500
+ DELTAE =    1.0000000000000000E-002
+ MAX_FREQ =    10.000000000000000     
+ MIN_FREQ =    5.0000000000000001E-003
+ GAUS_SIGMA =    2.0000000000000000E-002
+ VOLUME =    5099.9499999999998     
+ DSIGMA =   0.10969900000000000     
+ INTRA_BAND =  T
+ FERMI_ENERGY =    5.9093999999999998     
+ OCC_FROM_CODE =  T
+ MATRIX ELEMENTS FROM VASP =  T
+ NABLA FORMAT BINARY? =  T
+     Frequency grid:
+        Frequency step (eV)       :   1.9989999999999997E-002
+        Frequency steps           :         500
+        Frequency range (eV)      :    0.0050 to    10.0000

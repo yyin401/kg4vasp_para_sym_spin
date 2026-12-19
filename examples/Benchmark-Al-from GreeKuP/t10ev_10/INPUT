@@ -1,0 +1,18 @@
+####  INPUT FILE PARAMETERS
+SYSTEM= Al-tst
+NBANDS= 1536     # total number of bands
+FILE_NABLA=nabla.dat
+NABLA_BIN=TRUE 
+NKPOINTS= 1       # total number of kpoints 
+NP_FREQ= 500
+DELTAE= 1.0D-2     # degeneracy threshold for energies  
+MAX_FREQ= 10
+MIN_FREQ= 0.005
+GAUS_SIGMA= 0.10    # standard deviation for gaussian repres. of delta function in eV 
+VOLUME= 5099.95    # in Angstrom^3
+DEGAUSS= 0.109699       # electronic temperature (degauss in QE, sigma for VASP) in eV 
+INTRA_BAND=TRUE  
+FERMI_ENERGY= 5.9094  # in eV
+FROM_VASP=TRUE  
+OCC_FROM_CODE=TRUE
+N_ELECTRON= 768
