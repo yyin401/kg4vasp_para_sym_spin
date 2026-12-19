@@ -2,7 +2,7 @@ Modified by Yuan Yin, 06/2026
 
 This package includes a parallel version of KG4VASP.
 My environment is mpirun (Open MPI) 4.1.4/5.0.0
-Check the Makefile in the path /src to make sure the F90=mpifort or other compilers work in your system.
+Check the Makefile in the path /src to make sure the F90=mpifort or other compilers work on your system.
 The sum_rule.f90 and sigma_real_dc.f90 files are ignored during compilation. Thus, the output files are now kappa_vs_freq.dat, L11_vs_freq.dat, L12_vs_freq.dat, and L22_vs_freq.dat.
 The structure of kappa_vs_freq.dat includes freq (eV) in the 1st column, xx (11), yy (22), zz(33), and TRACE/3 (average for 3 directions) for the other columns.
 The structure of L11_vs_freq.dat includes freq (eV), 11, 12, 13, 21, 22, 23, 31, 32, 33, and TRACE/3 (average for 11, 22, and 33) columns.
@@ -18,13 +18,10 @@ There are two Fortran files in the path of /src, sigma_real.f90_para_asym and si
 The current default version uses the symmetric formalism of the KG equation, which is different from the original code from Di Paola.
 
 e.g.,
-in the path/src
-
-a) make clean
-
-b) cp sigma_real_para_sym_spin.f90 sigma_real.f90
-
-c) make
+in the path/src	
+a) make clean	
+b) cp sigma_real_para_sym_spin.f90 sigma_real.f90	
+c) make	
 
 There is an example for aluminium (Benchmark-Al-from GreeKuP) in the folder of 'examples'
 
