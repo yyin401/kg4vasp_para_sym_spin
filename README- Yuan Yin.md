@@ -37,22 +37,22 @@ Update to include spin, 12/18/2026
 We use the method from a GitHub project (https://github.com/octalduck/cs-kg4vasp) to include the spin-polarised case. So, you must include the keyword NISS = 1 or 2 (1 is non-spin-polarised, 2 is spin-polarised) in the INPUT file.
 
 
-Here I provide two typical INPUT and script files:
-xxxxxxxxxxxxxxxxxxxxxxxxxxx
-1) INPUT
-####  INPUT FILE PARAMETERS
-SYSTEM= b2FeSi136g4kk
-NBANDS= 1440     # total number of bands
-FILE_NABLA=nabla.dat
-NABLA_BIN=TRUE     # binary file to save storage and time
-NKPOINTS= 32       # total number of kpoints 
-NISS = 1           # 1 is for non-spin-polarised case, 2 is for spin-polarised case
-NP_FREQ= 200
-DELTAE= 1.0D-2      # degeneracy threshold for energies; I would suggest a value of 0.05-0.001.  
-MAX_FREQ= 1.0
-MIN_FREQ= 0.001
-GAUS_SIGMA= 0.01    # standard deviation for Gaussian repres. of delta function in eV. Do many tests from 0.01 to 0.2, depending on your system 
-VOLUME= 2046.28    # in Angstrom^3
+Here I provide two typical INPUT and script files:	
+xxxxxxxxxxxxxxxxxxxxxxxxxxx	
+1) INPUT	
+####  INPUT FILE PARAMETERS	
+SYSTEM= b2FeSi136g4kk	
+NBANDS= 1440     # total number of bands	
+FILE_NABLA=nabla.dat	
+NABLA_BIN=TRUE     # binary file to save storage and time	
+NKPOINTS= 32       # total number of kpoints 	
+NISS = 1           # 1 is for non-spin-polarised case, 2 is for spin-polarised case	
+NP_FREQ= 200	
+DELTAE= 1.0D-2      # degeneracy threshold for energies; I would suggest a value of 0.05-0.001.  	
+MAX_FREQ= 1.0	
+MIN_FREQ= 0.001	
+GAUS_SIGMA= 0.01    # standard deviation for Gaussian repres. of delta function in eV. Do many tests from 0.01 to 0.2, depending on your system	
+VOLUME= 2046.28    # in Angstrom^3	
 DEGAUSS= 0.3447       # electronic temperature (degauss in QE, sigma for VASP) in eV 
 INTRA_BAND=TRUE  
 FERMI_ENERGY= 17.2763  # in eV
