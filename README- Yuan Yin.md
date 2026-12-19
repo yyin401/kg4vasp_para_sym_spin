@@ -16,10 +16,14 @@ Be careful in extrapolating the frequency-dependent profiles for electrical/ther
 
 There are two Fortran files in the path of /src, sigma_real.f90_para_asym and sigma_real.f90_para_sym. They are the asymmetric and symmetric dynamic Onsager coefficients in the Kubo-Greenwood equation. You can copy each of them to sigma_real.f90 file to recompile the code.
 The current default version uses the symmetric formalism of the KG equation, which is different from the original code from Di Paola.
+
 e.g.,
 in the path/src
+
 a) make clean
+
 b) cp sigma_real_para_sym_spin.f90 sigma_real.f90
+
 c) make
 
 There is an example for aluminium (Benchmark-Al-from GreeKuP) in the folder of 'examples'
