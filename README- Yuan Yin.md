@@ -9,7 +9,7 @@ The structure of L11_vs_freq.dat includes freq (eV), 11, 12, 13, 21, 22, 23, 31,
 Thermal conductivity can be obtained by plotting the freq (eV) against TRACE/3 in the kappa_vs_freq.dat file.
 Electrical conductivity can be obtained by plotting the freq (eV) against TRACE/3 in the L11_vs_freq.dat file.
 
-Be careful in extrapolating the frequency-dependent profiles for electrical/thermal conductivities to zero frequency.
+Be careful when extrapolating the frequency-dependent profiles for electrical/thermal conductivities to zero frequency.
 1) First, you need to ignore the extremely high/low values at very low frequencies (e.g., 0.0001, 0.001, and 0.002 eV).
 2) Then, the parameter GAUS_SIGMA is very important; tests on this parameter must be done from 0.005 to 0.01 to ~0.3 eV.
 3) In the end, you will find that the frequency-dependent curves converge to an electrical/thermal conductivity value at low frequencies, but the noise becomes strong.
@@ -18,9 +18,12 @@ There are two Fortran files in the path of /src, sigma_real.f90_para_asym and si
 The current default version uses the symmetric formalism of the KG equation, which is different from the original code from Di Paola.
 
 e.g.,
-in the path/src	
-a) make clean	
-b) cp sigma_real_para_sym_spin.f90 sigma_real.f90	
+in the path/src
+
+a) make clean
+
+b) cp sigma_real_para_sym_spin.f90 sigma_real.f90
+
 c) make	
 
 There is an example for aluminium (Benchmark-Al-from GreeKuP) in the folder of 'examples'
@@ -48,7 +51,7 @@ NP_FREQ= 200
 DELTAE= 1.0D-2      # degeneracy threshold for energies; I would suggest a value of 0.05-0.001.  
 MAX_FREQ= 1.0
 MIN_FREQ= 0.001
-GAUS_SIGMA= 0.01    # standard deviation for gaussian repres. of delta function in eV. Do many tests from 0.01 to 0.2, depending on your system 
+GAUS_SIGMA= 0.01    # standard deviation for Gaussian repres. of delta function in eV. Do many tests from 0.01 to 0.2, depending on your system 
 VOLUME= 2046.28    # in Angstrom^3
 DEGAUSS= 0.3447       # electronic temperature (degauss in QE, sigma for VASP) in eV 
 INTRA_BAND=TRUE  
